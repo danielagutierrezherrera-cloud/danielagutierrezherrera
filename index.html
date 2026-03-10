@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A$AP Rocky | Artist Page</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#0a0a0a;
+color:white;
+}
+
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:black;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+color:#ff004c;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#ff004c;
+}
+
+/* HERO */
+
+.hero{
+height:90vh;
+background:url("https://images.genius.com/ccfb338f9d3b1e0e0e5d1d6bb0a2c8bb.1000x1000x1.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:70px;
+background:rgba(0,0,0,0.6);
+padding:20px 40px;
+border-radius:10px;
+}
+
+/* SECTIONS */
+
+section{
+padding:80px 10%;
+}
+
+h2{
+font-size:35px;
+margin-bottom:25px;
+color:#ff004c;
+}
+
+/* BIO */
+
+.bio{
+max-width:900px;
+font-size:18px;
+line-height:1.7;
+}
+
+/* ALBUMS */
+
+.albums{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:30px;
+}
+
+.album{
+background:#141414;
+border-radius:10px;
+overflow:hidden;
+transition:0.3s;
+}
+
+.album:hover{
+transform:scale(1.05);
+}
+
+.album img{
+width:100%;
+}
+
+.album p{
+padding:10px;
+text-align:center;
+}
+
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+transition:0.3s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* MUSIC BUTTONS */
+
+.music{
+text-align:center;
+}
+
+.btn{
+padding:15px 25px;
+margin:10px;
+border:none;
+border-radius:8px;
+background:#ff004c;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#ff336d;
+}
+#contacto{
+text-align:center;
+}
+
+form{
+max-width:500px;
+margin:auto;
+background:#141414;
+padding:30px;
+border-radius:10px;
+}
+
+input, textarea{
+width:100%;
+padding:12px;
+margin-top:8px;
+border-radius:6px;
+border:none;
+font-size:14px;
+}
+
+label{
+font-weight:bold;
+color:#ff004c;
+}
+/* FOOTER */
+
+footer{
+background:black;
+padding:30px;
+text-align:center;
+margin-top:40px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:40px;
+}
+
+nav{
+flex-direction:column;
+gap:15px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">A$AP Rocky</div>
+
+<ul>
+<li><a href="#bio">Biografía</a></li>
+<li><a href="#albums">Álbumes</a></li>
+<li><a href="#gallery">Galería</a></li>
+<li><a href="#music">Música</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<h1>A$AP Rocky</h1>
+
+</section>
+
+<section id="bio">
+<h2>¿Quién es A$AP Rocky?</h2>
+
+<p class="bio">
+
+A$AP Rocky, cuyo nombre real es Rakim Mayers,es un rapero, productor y modelo originario de Harlem, Nueva York. 
+Se convirtió en una figura importante del hip-hop moderno gracias a su estilo musical experimental y su influencia en la moda.
+
+Saltó a la fama con su mixtape Live.Love.A$AP y después lanzó álbumes exitosos como Long.Live.A$AP y Testing. 
+Además de su carrera musical, Rocky también es reconocido por su participación en el mundo de la moda y por colaborar con marcas de lujo.
+
+</p>
+
+</section>
+
+<section id="albums">
+
+<h2>Álbumes populares</h2>
+
+<div class="albums">
+
+<div class="album">
+<img src="https://i.scdn.co/image/ab67616d00001e02c8ced8a4d6b6b61eb592f3dd">
+<p>Long.Live.A$AP</p>
+</div>
+
+<div class="album">
+<img src="https://i.scdn.co/image/ab67616d0000b27349efdc44d0733042f8b99d57">
+<p>At.Long.Last.A$AP</p>
+</div>
+
+<div class="album">
+<img src="https://pixelframe.design/wp-content/uploads/2026/01/pixelframe-design_testing-asap-rocky-1.jpg">
+<p>Testing</p>
+</div>
+
+</div>
+</section>
+
+<section id="gallery">
+
+<h2>Galería</h2>
+
+<div class="gallery">
+
+<img src="https://variety.com/wp-content/uploads/2025/05/AAP-Rocky-Variety-Cover-Story-4.jpg">
+
+<img src="https://variety.com/wp-content/uploads/2025/05/AAP-Rocky-Variety-Cover-Story-6.jpg?w=1200&h=1500&crop=1">
+
+<img src="https://www.billboard.com/wp-content/uploads/2024/08/cover-aap-rocky-billboard-2024-bb12-ruven-afanador-4-1240.jpg?w=1024">
+
+<img src="https://images.squarespace-cdn.com/content/v1/605c6aa462ce2d326bb1cb7b/1761740223013-QUGC34NHETM4FLQSHQKS/ASAP+FOR+WEB23.jpg?format=1000w">
+
+<img src="https://variety.com/wp-content/uploads/2025/05/AAP-Rocky-Variety-Cover-Story-5.jpg">
+
+<img src="https://media.gq.com/photos/609d6e95967db483ca3c9e19/master/w_1600,c_limit/asap-rocky-gq-cover-june-july-2021-06.jpg">
+</div>
+
+</section>
+    
+<section id="video">
+  <h2>Entrevista con A$AP Rocky</h2>
+
+  <iframe width="100%" height="315"
+    src="https://www.youtube.com/embed/gQuxQxJAxZ0"
+    title="YouTube video player"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+  </iframe>
+</section>
+
+<section id="music" class="music">
+
+<h2>Escuchar Música</h2>
+
+<p>Escucha la música de A$AP Rocky en tus plataformas favoritas.</p>
+
+<br>
+
+<button class="btn" onclick="window.open('https://open.spotify.com/artist/13ubrt8QOOCPljQ2FL1Kca')">
+Spotify
+</button>
+
+<button class="btn" onclick="window.open('https://youtube.com/results?search_query=asap+rocky')">
+YouTube
+</button>
+<h3>Escucha una canción</h3>
+
+<iframe style="border-radius:12px"
+src="https://open.spotify.com/embed/track/0O3TAouZE4vL9dM5SyxgvH"
+width="100%"
+height="152"
+frameBorder="0"
+allowfullscreen=""
+allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+</iframe>
+</section>
+<section id="contacto">
+  <h2>Contacto</h2>
+
+  <form>
+    <label>Nombre:</label><br>
+    <input type="text" placeholder="Escribe tu nombre" required><br><br>
+
+    <label>Correo electrónico:</label><br>
+    <input type="email" placeholder="Escribe tu correo" required><br><br>
+
+    <label>Mensaje:</label><br>
+    <textarea placeholder="Escribe tu mensaje" rows="5" required></textarea><br><br>
+
+    <button type="submit" class="btn">Enviar mensaje</button>
+  </form>
+</section>
+<footer>
+
+<p>Daniela Gutierrez Herrera</p>
+</footer>
+
+</body>
+</html>
